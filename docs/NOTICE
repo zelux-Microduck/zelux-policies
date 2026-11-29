@@ -1,7 +1,9 @@
 Model provenance and licensing notice
 
-The weights and original metadata were supplied in need_models and originate from the
-upstream Microduck HD1910 adaptation and replica work. The preserved source README describes the
+All models currently included in this repository come from kissqy. We acknowledge kissqy
+for providing the models and related work. The weights and original metadata were supplied
+through need_models. ZELUX provides integration, runtime adaptation and deployment tooling;
+it does not claim to have originally trained these models. The preserved source README describes the
 models as personal non-commercial licensed. A complete license grant was not supplied.
 This repository does not relicense those weights or imply permission for redistribution,
 commercial use, or public upload. Confirm the author's terms before sharing the model archive.
