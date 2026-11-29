@@ -1,0 +1,15 @@
+{
+  "schema": "zelux.upstream-source-pin/v1",
+  "revision": "203cc07a2109d2ff3f1ed0be0f3b5f29206538af",
+  "note": "Local reviewed source fingerprints; revision alone does not prove a clean checkout or V313 binary identity.",
+  "files": {
+    "robotd/src/control.rs": "3c6b7a7453cb86cb255c3b1bf194b382d54a7eb0cc020a3f0ba7daf95168d4e2",
+    "duck-control/src/obs.rs": "4009c4a9809eed6906eb1692909ef138e85830fba59bea91199f0cd20e226596",
+    "duck-control/src/model.rs": "98108bb15b9930c7096e5bfff032d7fb8effe6c39e8059d24f9a9ebed325df60",
+    "duck-control/src/policy.rs": "fcd5265e78286a739865ba575f4c6d1ec98555fac6fa1c36a51190ceffdbfd21",
+    "duck-control/src/deployment.rs": "342602cf0320ff22de3537a6b46e534291180b794fca2ec8e77b502fc2cfa172",
+    "robotd-params/src/lib.rs": "6e10db4b31411b142b5f04d920a3ae7f4b74f026c1f3ef23b85970923d88fd90",
+    "Cargo.toml": "ab46e99533a73f72480a4d89bd2f0f6bedc810c787c46163a0cd6ca8524989e2",
+    "Cargo.lock": "fa1668b2e909f80bb4fc6db66a634742f6b42cfe79df6b51c6d5d90db36a08cf"
+  }
+}

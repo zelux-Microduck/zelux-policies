@@ -1,0 +1,293 @@
+{
+  "schema": "zelux.policy-catalog/v1",
+  "version": "0.1.0",
+  "archive_only": true,
+  "hardware_claim": {
+    "servos": "hd1910",
+    "source": "docs/SOURCE-README.md",
+    "verified_for_current_robotd": false
+  },
+  "entries": [
+    {
+      "id": "microduck.ground_pick",
+      "path": "models/ground_pick",
+      "task": "Mjlab-GroundPick-Flat-Backlash-MicroDuck",
+      "weight_present": true,
+      "expected_onnx_sha256": "b14e3a8b56ddbb8d2d831e727774a168c8f5b00194e3e431ae7593a840498c69",
+      "teacher_only": false,
+      "deployment_approved": false,
+      "artifacts": {
+        "deployment-contract.json": {
+          "sha256": "2d2e807aadb1f98df7b64e5f3378041db6fd939e5e286a9958f1b1540ab21fee",
+          "size": 316435
+        },
+        "deployment-runtime.json": {
+          "sha256": "17d8dac2df102ea80b9ce8513ab45a10e60d16d913cbdaca330d4a01e329e907",
+          "size": 472
+        },
+        "manifest.json": {
+          "sha256": "12d6870830a48bdc00f9c1dd961e09263919c535cb2604d31659e080ff497b83",
+          "size": 5556
+        },
+        "model-info.json": {
+          "sha256": "eae1c29bb287c49dec2ae5b8e5fc6838c4a622bc630fd548cc7e91682a38a276",
+          "size": 126
+        },
+        "policy.onnx": {
+          "sha256": "b14e3a8b56ddbb8d2d831e727774a168c8f5b00194e3e431ae7593a840498c69",
+          "size": 795476
+        }
+      }
+    },
+    {
+      "id": "microduck.kick_left",
+      "path": "models/kick_left",
+      "task": "Mjlab-BallKickLeft-Flat-Backlash-MicroDuck",
+      "weight_present": true,
+      "expected_onnx_sha256": "ee0376c927044cdece056ba1d3e6eac77b3e02ee3f701f1feb437c183ed39a6d",
+      "teacher_only": false,
+      "deployment_approved": false,
+      "artifacts": {
+        "deployment-contract.json": {
+          "sha256": "0b3b2183ae873ca0fd289d82fd98f1aec046cd33abf038815eaf1aca14a10005",
+          "size": 468205
+        },
+        "manifest.json": {
+          "sha256": "b02df1889d690219b900c7a7d41e57ac901c14791f7e27c681fa84eadc17db57",
+          "size": 6349
+        },
+        "policy.onnx": {
+          "sha256": "ee0376c927044cdece056ba1d3e6eac77b3e02ee3f701f1feb437c183ed39a6d",
+          "size": 795426
+        }
+      }
+    },
+    {
+      "id": "microduck.kick_right",
+      "path": "models/kick_right",
+      "task": "Mjlab-BallKick-Flat-MicroDuck",
+      "weight_present": false,
+      "expected_onnx_sha256": "67ad09d82f4865d222a7ae06f250cf9f77f08c27e4f019ee3f7e431a764419fd",
+      "teacher_only": false,
+      "deployment_approved": false,
+      "artifacts": {
+        "deployment-contract.json": {
+          "sha256": "48ba1c5217705b5af6ef7279e85413346e46de9ab146dc5f8864b95b5514f4ae",
+          "size": 425308
+        },
+        "deployment-runtime.json": {
+          "sha256": "07580e30eab8e26b0efea5e1266532de843a51165d652d2b098a7efd283d7b02",
+          "size": 472
+        },
+        "manifest.json": {
+          "sha256": "ba1fbae9b89f19f8c9e8ce2233e75ca5639b6380365ea19aed1160aac76ee3cb",
+          "size": 4666
+        },
+        "model-info.json": {
+          "sha256": "c8392e7f0893c00c87cb66de1702907eb0a18fe0f2966c1a25cdd98b002f93ad",
+          "size": 126
+        }
+      }
+    },
+    {
+      "id": "microduck.roulade",
+      "path": "models/roulade",
+      "task": "Mjlab-Roulade-Flat-MicroDuck",
+      "weight_present": true,
+      "expected_onnx_sha256": "59e15d7b04d0c40e9b11b8a70bdecae6da87a5e096efc204fb58eea304fcbbac",
+      "teacher_only": false,
+      "deployment_approved": false,
+      "artifacts": {
+        "deployment-contract.json": {
+          "sha256": "2e40493605eac00978db51bcc0e127d6681fb78b170694f979c703bcd8dff330",
+          "size": 278563
+        },
+        "deployment-runtime.json": {
+          "sha256": "5be6255feba32d60fcffaa98b5333d244c738d25320b5761304b9448a9444a73",
+          "size": 472
+        },
+        "manifest.json": {
+          "sha256": "f097326d4331fdd298e2d4ad4e7ade8aec8d8148195b0db2e0b30b968dce15b5",
+          "size": 3879
+        },
+        "model-info.json": {
+          "sha256": "22d43ea985d210a34b4dc605feb4215dc8b022ed9f1f0a7de492d3989086fcff",
+          "size": 120
+        },
+        "policy.onnx": {
+          "sha256": "59e15d7b04d0c40e9b11b8a70bdecae6da87a5e096efc204fb58eea304fcbbac",
+          "size": 795451
+        }
+      }
+    },
+    {
+      "id": "microduck.sitstand",
+      "path": "models/sitstand",
+      "task": "Mjlab-SitStand-Flat-MicroDuck",
+      "weight_present": true,
+      "expected_onnx_sha256": "1c94934c6421ec72ed48079cea74966868a7a59f7d732e0207d0f7bdaeed3c50",
+      "teacher_only": false,
+      "deployment_approved": false,
+      "artifacts": {
+        "deployment-contract.json": {
+          "sha256": "fcd3b944a0bd6314daa4f27a050817e3e189e36fc30687cc1623ed7a6700aaef",
+          "size": 75689
+        },
+        "deployment-runtime.json": {
+          "sha256": "b9b0385fc48ed013e18b3881877e0a2fd0949b38c76d0399e4b32c6972b67e1b",
+          "size": 674
+        },
+        "manifest.json": {
+          "sha256": "24428f211159adcf19c9a474487489b1f532e7d7900d7b3549bfefbc927b243a",
+          "size": 414
+        },
+        "policy.onnx": {
+          "sha256": "1c94934c6421ec72ed48079cea74966868a7a59f7d732e0207d0f7bdaeed3c50",
+          "size": 793860
+        }
+      }
+    },
+    {
+      "id": "microduck.stand",
+      "path": "models/stand",
+      "task": "Mjlab-StandUp-Rough-Backlash-MicroDuck",
+      "weight_present": true,
+      "expected_onnx_sha256": "a481d9f211f31d9476ab1a319fe362a21ef0879d9fa59442a122845af598268c",
+      "teacher_only": true,
+      "deployment_approved": false,
+      "artifacts": {
+        "deployment-contract.json": {
+          "sha256": "5db434f4255858b88f26312e0286ed8801df94fda735e13f9f290eecbd2d17a1",
+          "size": 352952
+        },
+        "deployment-runtime.json": {
+          "sha256": "ffc1c8b29fe916131c26cb2959d9067bce59729b3c49f54bd559c6c465370134",
+          "size": 1029
+        },
+        "manifest.json": {
+          "sha256": "b34e9c57743571e91680ade1d646149ad8a831ebb19116d41a18a36e4312f2d7",
+          "size": 5470
+        },
+        "model-info.json": {
+          "sha256": "01edf513bc99b7483a93bd8f0ba6f0e31a0306dfffcb4b07353293ba8ee226a7",
+          "size": 944
+        },
+        "policy.onnx": {
+          "sha256": "a481d9f211f31d9476ab1a319fe362a21ef0879d9fa59442a122845af598268c",
+          "size": 795462
+        }
+      }
+    },
+    {
+      "id": "microduck.walk",
+      "path": "models/walk",
+      "task": "Mjlab-VelStand-Rough-Backlash-MicroDuck",
+      "weight_present": true,
+      "expected_onnx_sha256": "1cbf8730eadd75a5704332c9f3c10f60bfa9412135b907831c9dbd731ce1795f",
+      "teacher_only": false,
+      "deployment_approved": false,
+      "artifacts": {
+        "deployment-contract.json": {
+          "sha256": "8ac94b3903dc8af0f75b41281fb245907c0cccf85822530ff8848c8553391f1e",
+          "size": 431990
+        },
+        "deployment-execution.json": {
+          "sha256": "1e77b8c032cf784a7d3d059d0e8d1a32e71fa49d56e1a399aeac7ebc03e2afc9",
+          "size": 225
+        },
+        "deployment-runtime.json": {
+          "sha256": "0a71011ea44943aa51b22efd9cea4da4b23be3533e48a6a94d300b82678b08e2",
+          "size": 974
+        },
+        "manifest.json": {
+          "sha256": "d61b0ce5745f82fc8553dc6718dfc9b4cd11dc8fc24ad2e40e7323cfb80fe4d5",
+          "size": 5548
+        },
+        "model-info.json": {
+          "sha256": "27333c5744d4b94800eee07c3183d13324862437979c79169b52769d5eafb327",
+          "size": 123
+        },
+        "policy.onnx": {
+          "sha256": "1cbf8730eadd75a5704332c9f3c10f60bfa9412135b907831c9dbd731ce1795f",
+          "size": 795454
+        }
+      }
+    },
+    {
+      "id": "roller.crouch",
+      "path": "roller/crouch",
+      "task": "Mjlab-RollerCrouch-Flat-Backlash-MicroDuck",
+      "weight_present": false,
+      "expected_onnx_sha256": "82be20b115d925ab5adfd20c12188364dd841a2c533eba3bfd64fb9212fe4aa4",
+      "teacher_only": false,
+      "deployment_approved": false,
+      "artifacts": {
+        "deployment-contract.json": {
+          "sha256": "1b8a22cac01ec433ab0bf79e726d7c7ad78b9106dd087f513b1769bba403956e",
+          "size": 479861
+        },
+        "manifest.json": {
+          "sha256": "c43d3c9ad0eed2603064123e40765640894f967614464a02aaa3bbeddf3bae4e",
+          "size": 6462
+        }
+      }
+    },
+    {
+      "id": "roller.spin",
+      "path": "roller/spin",
+      "task": "Mjlab-Spin-Flat-MicroDuck",
+      "weight_present": false,
+      "expected_onnx_sha256": "621fe9f3ae3463089033c76354f8290e23457898af7e3e78de008af4a7180569",
+      "teacher_only": false,
+      "deployment_approved": false,
+      "artifacts": {
+        "deployment-contract.json": {
+          "sha256": "d67e72bded6a8e891de1c789ffae08e58a53ceed63bf33fbe91156b9f15b298b",
+          "size": 440145
+        },
+        "manifest.json": {
+          "sha256": "a3339660d84721e98436566bfaf76b019a20da05a14d2ec6a6c096a58ba99002",
+          "size": 4841
+        }
+      }
+    },
+    {
+      "id": "roller.standup",
+      "path": "roller/standup",
+      "task": "Mjlab-RollerStandUp-Flat-MicroDuck",
+      "weight_present": false,
+      "expected_onnx_sha256": "2575b5894bcd8e3fdbe005b1a7b90d9491085726df32000c26cf5b92b7a10ebb",
+      "teacher_only": false,
+      "deployment_approved": false,
+      "artifacts": {
+        "deployment-contract.json": {
+          "sha256": "576e89573cb36962f29f9d6fbb4eb46ebc073c14029b0cbec7f97cdc6512d567",
+          "size": 478642
+        },
+        "manifest.json": {
+          "sha256": "53a07090f6bfa9beb376da31fe671988f75001aeaf7450e6de438840295eec6d",
+          "size": 4747
+        }
+      }
+    },
+    {
+      "id": "roller.swizzle",
+      "path": "roller/swizzle",
+      "task": "Mjlab-Velocity-Swizzle-Backlash-MicroDuck",
+      "weight_present": false,
+      "expected_onnx_sha256": "14195135fcaa60cc45c36181d31542e76f07d873261ecae41dca72c0b795fcc8",
+      "teacher_only": false,
+      "deployment_approved": false,
+      "artifacts": {
+        "deployment-contract.json": {
+          "sha256": "a660219b1e665b3407c4520401601b8600e89c7e2a15fbfa11ac4ab28cc6d02b",
+          "size": 508550
+        },
+        "manifest.json": {
+          "sha256": "931e1cc97624c8ec42bbe4dbf1e58f774a971eb199ec813c34c82d5c642f446a",
+          "size": 6884
+        }
+      }
+    }
+  ]
+}

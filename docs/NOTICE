@@ -1,0 +1,9 @@
+Model provenance and licensing notice
+
+The weights and original metadata were supplied in need_models and originate from the
+upstream Microduck HD1910 adaptation and replica work. The preserved source README describes the
+models as personal non-commercial licensed. A complete license grant was not supplied.
+This repository does not relicense those weights or imply permission for redistribution,
+commercial use, or public upload. Confirm the author's terms before sharing the model archive.
+Local adaptation code and new execution declarations do not change the original model license.
+See docs/SOURCE-README.md and catalog.json for the retained source and artifact hashes.
