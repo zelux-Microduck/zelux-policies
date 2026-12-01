@@ -8,17 +8,17 @@
 
 **当前仓库收录的模型均来自 `kissqy`，感谢其提供的模型与相关工作。** 模型通过 `need_models` 目录归档至本仓库；ZELUX 负责解耦集成、运行时适配和部署工具，不将这些模型声明为自行训练的原创模型。
 
-**当前状态：完整归档 + walk 专用台架试运行适配。** 本地 Git 仓库已初始化；没有创建远程仓库或修改设备上的策略。walk 已提供显式执行配置、离线推理及试运行打包工具；其余模型仍未适配，所有模型仍未完成本次实机运动验收。
+**当前状态：完整归档 + walk 与可用动作模型的代码适配。** 坐立、翻滚、地面拾取和左踢已接入独立模型契约、候选配置和离线打包工具，详见 [动作模型接入与部署](docs/SKILLS-INTEGRATION.md)。这不代表已部署或通过实机运动验收；原始来源标记保持不变。
 
 ## 当前模型
 
 | 目录 | 权重 | 用途/状态 |
 | --- | --- | --- |
 | models/walk | 有 | 已提供当前运行时专用试运行适配，待实机验收 |
-| models/sitstand | 有 | 坐立切换；原始 manifest 信息不完整 |
-| models/ground_pick | 有 | 地面拾取 |
-| models/roulade | 有 | 翻滚 |
-| models/kick_left | 有 | 左脚踢球 |
+| models/sitstand | 有 | 坐立切换；通过配套契约适配，待实机验收 |
+| models/ground_pick | 有 | 地面拾取；契约适配，待实机验收 |
+| models/roulade | 有 | 前滚翻；契约适配，待实机验收 |
+| models/kick_left | 有 | 左脚踢球；契约适配，待实机验收 |
 | models/stand | 有 | 起身训练老师，teacher_only，禁止作为普通站立策略部署 |
 | models/kick_right | 缺失 | 仅保存元数据 |
 | roller/swizzle、crouch、spin、standup | 缺失 | 四项均仅保存元数据 |

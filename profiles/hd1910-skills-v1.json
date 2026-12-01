@@ -1,0 +1,18 @@
+{
+  "schema": "zelux.policy-skills-profile/v1",
+  "id": "hd1910-skills-v1",
+  "runtime_api_min": 44,
+  "motion_validated": false,
+  "models": {
+    "walk": "1cbf8730eadd75a5704332c9f3c10f60bfa9412135b907831c9dbd731ce1795f",
+    "sitstand": "1c94934c6421ec72ed48079cea74966868a7a59f7d732e0207d0f7bdaeed3c50",
+    "roulade": "59e15d7b04d0c40e9b11b8a70bdecae6da87a5e096efc204fb58eea304fcbbac",
+    "ground_pick": "b14e3a8b56ddbb8d2d831e727774a168c8f5b00194e3e431ae7593a840498c69",
+    "kick_left": "ee0376c927044cdece056ba1d3e6eac77b3e02ee3f701f1feb437c183ed39a6d"
+  },
+  "unavailable": ["kick_right", "stand", "roller"],
+  "sitstand": {"sit_flag": 1, "rise_flag": 0, "rise_s": 1.0, "ramp_s": 2.0},
+  "roulade": {"duration": 1.0, "chain": true},
+  "ground_pick": {"period_s": 4.0, "end_phase": 0.7},
+  "kick_left": {"duration": 0.5, "chain": false}
+}
