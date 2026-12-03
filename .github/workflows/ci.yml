@@ -1,0 +1,30 @@
+name: ci
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    strategy:
+      matrix:
+        python-version: ['3.11', '3.13']
+    steps:
+      - uses: actions/checkout@v4
+        with: {persist-credentials: false}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - run: |
+          python -m pip install --only-binary=:all: onnx==1.20.0 onnxruntime==1.23.2 numpy==2.3.5
+      - name: Validate catalog hashes and model contracts
+        run: |
+          python tools/verify.py
+          python -m unittest discover -s tests -v
+      - name: Exercise all five shipped models without motor I/O
+        run: python tools/rehearse_skills.py --steps 1000 > model-inference.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: policy-validation-${{ matrix.python-version }}
+          path: model-inference.json
+          if-no-files-found: error
