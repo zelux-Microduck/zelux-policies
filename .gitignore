@@ -4,3 +4,4 @@ __pycache__/
 dist/
 docs/*
 !docs/SKILLS-INTEGRATION.md
+!docs/HD1910-GROUND-RECOVERY.md

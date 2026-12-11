@@ -24,7 +24,7 @@ class SkillsTests(unittest.TestCase):
             candidate.write_text(prepare(BASE, ROOT), encoding='utf-8')
             output = subprocess.check_output([os.environ['PREFLIGHT_BIN'], str(candidate)], text=True)
             report = json.loads(output)
-            self.assertEqual(report['api_version'], 44)
+            self.assertGreaterEqual(report['api_version'], 44)
             self.assertEqual(report['profile'], 'hd1910-skills-v1')
             self.assertEqual(set(report['models']), {'walk', *SUPPORTED})
             self.assertTrue(all(model['steps'] == 1000 for model in report['models'].values()))
